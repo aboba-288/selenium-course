@@ -1,3 +1,4 @@
+# Задание модуля 1: скрипт регистрации registration1.html
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 import time
